@@ -1,5 +1,5 @@
 {
- "key": "cb756bb5",
+ "key": "fc39d151",
  "stars": 5,
  "contributions": 396,
  "repos": 30,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 12
  },
  "pins": [
