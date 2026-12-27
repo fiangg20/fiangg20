@@ -1,8 +1,8 @@
 {
- "key": "71b36f47",
+ "key": "cac8e3e1",
  "stars": 5,
- "contributions": 418,
- "repos": 35,
+ "contributions": 425,
+ "repos": 36,
  "followers": 5,
  "languages": [
   [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 3,
+    "c": 10,
     "day": 27,
     "today": true
    },
@@ -169,6 +169,15 @@
    "fork": false,
    "stars": 1,
    "language": "Luau",
+   "topics": []
+  },
+  {
+   "name": "boardos",
+   "url": "https://github.com/fiangg20/boardos",
+   "text": "A lightweight, gaming-ready Linux system built on Arch. Yours from the first boot to the last file.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
    "topics": []
   },
   {
