@@ -1,8 +1,8 @@
 {
- "key": "28a26421",
+ "key": "122112dc",
  "stars": 5,
- "contributions": 426,
- "repos": 36,
+ "contributions": 434,
+ "repos": 38,
  "followers": 5,
  "languages": [
   [
@@ -27,7 +27,7 @@
   ],
   [
    "HTML",
-   174878
+   274043
   ],
   [
    "C",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 8,
     "day": 29,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 12
  },
  "pins": [
@@ -180,13 +180,38 @@
    "topics": []
   },
   {
+   "name": "boardos-web",
+   "url": "https://github.com/fiangg20/boardos-web",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "register",
+   "url": "https://github.com/fiangg20/register",
+   "text": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "boardos",
    "url": "https://github.com/fiangg20/boardos",
    "text": "A lightweight, gaming-ready Linux system built on Arch. Yours from the first boot to the last file.",
    "fork": false,
    "stars": 0,
    "language": "Shell",
-   "topics": []
+   "topics": [
+    "arch-linux",
+    "gaming",
+    "linux-distro",
+    "linux-gaming",
+    "steam",
+    "wine"
+   ]
   },
   {
    "name": "base",
