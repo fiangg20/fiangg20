@@ -1,8 +1,8 @@
 {
- "key": "dcecc586",
+ "key": "871ab8b",
  "stars": 5,
- "contributions": 434,
- "repos": 38,
+ "contributions": 436,
+ "repos": 39,
  "followers": 5,
  "languages": [
   [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 30,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 12
  },
  "pins": [
@@ -184,6 +184,15 @@
    "topics": []
   },
   {
+   "name": "tinydroid",
+   "url": "https://github.com/fiangg20/tinydroid",
+   "text": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
    "name": "boardos-web",
    "url": "https://github.com/fiangg20/boardos-web",
    "text": "",
@@ -207,7 +216,7 @@
    "text": "A lightweight, gaming-ready Linux system built on Arch. Yours from the first boot to the last file.",
    "fork": false,
    "stars": 0,
-   "language": "Shell",
+   "language": "Python",
    "topics": [
     "arch-linux",
     "gaming",
