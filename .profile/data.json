@@ -1,5 +1,5 @@
 {
- "key": "122112dc",
+ "key": "dcecc586",
  "stars": 5,
  "contributions": 434,
  "repos": 38,
@@ -123,9 +123,13 @@
    {
     "c": 8,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
